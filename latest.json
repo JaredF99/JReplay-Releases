@@ -1,0 +1,9 @@
+{
+    "version":  "1.0.0",
+    "releaseUrl":  "https://github.com/JaredF99/JReplay-Releases/releases/tag/v1.0.0",
+    "installerName":  "JReplay-Setup-1.0.0.exe",
+    "downloadUrl":  "https://github.com/JaredF99/JReplay-Releases/releases/download/v1.0.0/JReplay-Setup-1.0.0.exe",
+    "sizeBytes":  52226945,
+    "sha256":  "b56e1df45ea9b9ac7b7b1dfeb8e8f12958bf6eb2c51673f13ee0698b2297c7ac",
+    "releaseNotes":  "Initial Windows release of JReplay."
+}
